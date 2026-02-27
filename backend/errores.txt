@@ -1,0 +1,16 @@
+El error persiste porque, aunque los dispositivos locales 
+y el primer dispositivo de la base de datos funcionan correctamente, 
+los demás dispositivos de la base de datos no actualizan sus valores 
+ni responden al monitoreo. 
+Esto ocurre porque la actualización en el store Vuex se hacía 
+por índice y no por identificador único, lo que provoca que solo 
+algunos dispositivos sean reactivos y se actualicen correctamente. 
+Además, si algún dispositivo no tiene la propiedad `opera` 
+correctamente inicializada, Vue no puede hacer el seguimiento de los 
+cambios.
+
+ Posible Solución  
+Asegúrate de que todos los dispositivos tengan la propiedad `opera` 
+desde el inicio y que las actualizaciones en el store se realicen 
+usando el identificador único de cada dispositivo, no el índice del 
+array.

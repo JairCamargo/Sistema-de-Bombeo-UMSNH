@@ -1,0 +1,314 @@
+/* Remove problematic styles */
+
+* {
+    transition: none !important;
+    animation: none !important;
+}
+
+
+/* Modal Base Styles */
+
+.modal {
+    display: none;
+}
+
+.modal.show {
+    display: block !important;
+    opacity: 1 !important;
+}
+
+.modal-dialog {
+    max-width: 600px !important;
+    /* Aumentado de 85% */
+    width: 1600px !important;
+    /* Aumentado de 1200px */
+    margin: 0.5rem auto !important;
+}
+
+.modal-content {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    background: #ffffff;
+    padding: 1.5rem;
+    height: 95vh;
+    /* Altura casi completa */
+}
+
+
+/* Section Styles */
+
+.section-title {
+    color: #2c3e50;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid #e9ecef;
+}
+
+
+/* Info Grid */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.info-item {
+    padding: 0.75rem;
+    background-color: #f8f9fa;
+    border-radius: 0.5rem;
+}
+
+.info-item .label {
+    display: block;
+    font-size: 0.875rem;
+    color: #6c757d;
+    margin-bottom: 0.25rem;
+}
+
+.info-item .value {
+    font-weight: 500;
+}
+
+
+/* Parameters Grid */
+
+.parameters-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1rem;
+    overflow-y: auto;
+    padding-right: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.parameter-card {
+    background: white;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.param-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.param-header i {
+    font-size: 1rem;
+    color: #6c757d;
+}
+
+.current-value {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #0d6efd;
+    margin-bottom: 0.5rem;
+}
+
+.param-name {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+.param-value {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.param-value small {
+    font-size: 0.9rem;
+    color: #6c757d;
+    font-weight: normal;
+}
+
+.gauge-bar {
+    height: 6px;
+    background: #e9ecef;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 0.4rem;
+}
+
+.gauge-fill {
+    height: 100%;
+    transition: width 0.3s ease;
+}
+
+.gauge-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: #6c757d;
+}
+
+.nominal {
+    color: #198754;
+    font-weight: 500;
+}
+
+
+/* Status Colors */
+
+.status-normal {
+    border-left: 4px solid #198754;
+}
+
+.status-warning {
+    border-left: 4px solid #ffc107;
+}
+
+.status-danger {
+    border-left: 4px solid #dc3545;
+}
+
+
+/* Status Footer */
+
+.status-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem;
+    border-radius: 8px;
+    margin-top: 1rem;
+}
+
+.status-text {
+    font-weight: 500;
+}
+
+.update-time {
+    color: #6c757d;
+}
+
+
+/* Scrollbar Styles */
+
+.modal-body {
+    max-height: 80vh;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e0 #f8f9fa;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    /* Sidebar fijo + contenido */
+    gap: 2rem;
+    padding: 0 !important;
+    height: calc(90vh - 100px);
+}
+
+.modal-body::-webkit-scrollbar {
+    width: 6px;
+}
+
+.modal-body::-webkit-scrollbar-track {
+    background: #f8f9fa;
+}
+
+.modal-body::-webkit-scrollbar-thumb {
+    background-color: #cbd5e0;
+    border-radius: 3px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .modal-dialog {
+        width: 95% !important;
+        margin: 1rem auto !important;
+    }
+    .parameters-grid {
+        grid-template-columns: 1fr;
+    }
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+    .current-value {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .parameters-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Disable Bootstrap's modal animations */
+
+#detalleDispositivo {
+    transition: none !important;
+}
+
+
+/* Remover estas secciones */
+
+
+/* Modal Styles */
+
+.modal-fullsize {
+    max-width: 85%;
+    width: 85%;
+    margin: 1rem auto;
+}
+
+
+/* Chart Section Styles */
+
+.chart-container {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-top: 2rem;
+    height: 300px;
+    /* Altura fija para mejor visualización */
+    width: 100%;
+}
+
+
+/* Chart Title Section */
+
+.chart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.chart-title {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #2d3436;
+}
+
+
+/* Legend Styles */
+
+.chart-legend {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+    padding: 0.5rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: #6c757d;
+}

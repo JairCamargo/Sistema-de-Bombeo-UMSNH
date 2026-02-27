@@ -1,0 +1,71 @@
+Backend (Carpeta backend)
+
+Es el servidor que gestiona la lógica de negocio, la conexión a la base de datos y expone una API para 
+que el frontend pueda consultar, agregar o modificar datos de las bombas/dispositivos.
+Archivos principales:
+
+index.js
+Configura el servidor Express.
+Define rutas (endpoints) como /dispositivos para obtener la lista de bombas.
+Maneja la conexión a la base de datos PostgreSQL.
+Implementa lógica de autenticación y operaciones CRUD (crear, leer, actualizar, borrar).
+
+Otros archivos
+Documentación (errores.txt, funcionamiento_backend_frontend.txt).
+Archivos de configuración o scripts adicionales.
+
+El backend recibe peticiones HTTP (por ejemplo, GET /dispositivos).
+Consulta la base de datos o usa lógica interna para obtener los datos.
+Devuelve los datos en formato JSON al frontend.
+Puede recibir datos del frontend para crear o modificar bombas.
+
+
+Frontend (Carpeta frontend)
+Es la aplicación visual (hecha en Vue.js) que el usuario ve y con la que interactúa desde el navegador.
+
+Archivos principales:
+src/components/Dispositivos/ViewDispositivos.vue
+Muestra la lista de bombas/dispositivos como tarjetas.
+Permite monitorear, ver detalles, etc.
+
+src/components/Dispositivos/Dispositivo.vue
+Componente para mostrar cada bomba/dispositivo individualmente.
+
+src/components/Dispositivos/DispositivoDialogo.vue
+Muestra la información detallada de una bomba en un modal.
+
+src/components/Bomba/crearBomba.vue
+Formulario para crear nuevas bombas.
+
+src/servicios/dsDispositivos.js
+Servicio que contiene dispositivos locales de ejemplo.
+
+src/store/index.js
+Store Vuex, almacena el estado global de los dispositivos y gestiona las mutaciones.
+Archivos de estilos (.css), configuración (package.json), etc.
+
+El frontend hace peticiones HTTP al backend para obtener o modificar datos.
+Muestra los datos en tarjetas, tablas o formularios.
+Permite al usuario interactuar (monitorear, ver detalles, crear, etc.).
+Usa el store para mantener el estado sincronizado en toda la app.
+
+Interacción entre Backend y Frontend
+Flujo típico:
+El usuario abre la aplicación (frontend).
+El frontend solicita la lista de bombas al backend (GET /dispositivos).
+El backend responde con los datos en formato JSON.
+El frontend muestra los datos en tarjetas y permite acciones como monitoreo o ver detalles.
+Si el usuario crea o edita una bomba, el frontend envía los datos al backend, que los guarda 
+en la base de datos y responde con el resultado.
+El frontend actualiza la vista según la respuesta del backend.
+
+Resumen de la relación entre archivos
+Backend:
+index.js es el núcleo, maneja rutas y lógica.
+Otros archivos documentan o configuran el servidor.
+
+Frontend:
+Componentes .vue muestran y gestionan la interfaz.
+dsDispositivos.js provee datos locales de ejemplo.
+store/index.js mantiene el estado global y sincroniza los datos entre componentes.
+El frontend y backend se comunican siempre por peticiones HTTP (API REST).

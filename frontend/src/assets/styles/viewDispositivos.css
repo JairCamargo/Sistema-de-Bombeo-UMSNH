@@ -1,0 +1,296 @@
+/* Card Styles */
+
+.card {
+    border: none;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+
+/* Modal Base Styles - Add/Update these styles */
+
+.modal {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    display: none;
+    z-index: 1050 !important;
+}
+
+.modal.show {
+    display: block !important;
+    opacity: 1 !important;
+}
+
+.modal-dialog {
+    position: relative !important;
+    width: 65vw !important;
+    /* Reduced from 85vw */
+    max-width: 750px !important;
+    /* Reduced from 800px */
+    margin: 1.75rem auto !important;
+    transform: none !important;
+    pointer-events: auto;
+}
+
+.modal-content {
+    position: relative !important;
+    max-height: fit-content;
+    overflow-y: hidden;
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    background-color: #f8f9fa !important;
+    /* Light gray background */
+    padding: 1rem !important;
+    /* Added padding control */
+}
+
+
+/* Disable ALL transitions and transforms */
+
+.modal,
+.modal-dialog,
+.modal-content,
+.modal-backdrop,
+.fade {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+    -webkit-transform: none !important;
+    -moz-transform: none !important;
+    -ms-transform: none !important;
+    backface-visibility: hidden !important;
+}
+
+
+/* Fix backdrop */
+
+.modal-backdrop {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background-color: rgba(0, 0, 0, 0.5) !important;
+    z-index: 1040 !important;
+}
+
+.modal-backdrop.show {
+    opacity: 0.5 !important;
+}
+
+
+/* Device Overview */
+
+.device-overview {
+    margin-bottom: 0.35rem !important;
+}
+
+
+/* Parameters Grid */
+
+.parameters-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    /* Force 4 columns */
+    gap: 0.8rem !important;
+    margin-bottom: 1rem !important;
+}
+
+.parameter-card {
+    background: white;
+    border-radius: 10px;
+    padding: 1rem !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    min-width: 140px !important;
+}
+
+
+/* Adjust value sizes */
+
+.current-value {
+    font-size: 1.4rem !important;
+    margin-bottom: 0.5rem !important;
+}
+
+.unit {
+    font-size: 0.8rem !important;
+}
+
+.param-header {
+    margin-bottom: 0.4rem !important;
+}
+
+.param-header i {
+    font-size: 1rem !important;
+}
+
+.param-name {
+    font-size: 0.85rem !important;
+}
+
+
+/* Chart Container */
+
+.chart-container {
+    height: 200px !important;
+    /* Reduced height */
+    margin-top: 0.5rem !important;
+    width: 100%;
+    /* Changed from 80% */
+    margin: 0.4rem 0;
+    /* Reduced from 0.5rem */
+    padding: 0.15rem;
+}
+
+
+/* Utilities */
+
+.mb-4 {
+    margin-bottom: 0.35rem !important;
+}
+
+
+/* Button Styles */
+
+.btn-link {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    background-color: #0d6efd;
+    border: none;
+    box-shadow: 0 2px 4px rgba(13, 110, 253, 0.2);
+    margin-top: 0.5rem;
+    position: relative;
+}
+
+.btn-link:hover {
+    background-color: #0b5ed7;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(13, 110, 253, 0.3);
+}
+
+.btn-link i {
+    font-size: 1.1rem;
+}
+
+
+/* Performance Optimizations */
+
+.no-animation {
+    transition: none !important;
+    animation: none !important;
+}
+
+.no-animation * {
+    transition: none !important;
+    animation: none !important;
+}
+
+.modal.show,
+.modal-content,
+.parameter-card,
+.modal-dialog,
+.modal-backdrop {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.parameter-card.status-warning .current-value {
+    color: #ffc107;
+    animation: pulse 2s infinite;
+}
+
+.parameter-card.status-danger .current-value {
+    color: #dc3545;
+    animation: pulse 1s infinite;
+}
+
+
+/* Chart title adjustments */
+
+.chart-title {
+    font-size: 1rem !important;
+    color: #495057;
+    margin-bottom: 0.8rem !important;
+    display: flex;
+    align-items: center;
+}
+
+
+/* Gauge bar improvements */
+
+.gauge-container {
+    height: 6px !important;
+    margin: 0.6rem 0 !important;
+    /* Slightly thinner bars */
+}
+
+
+/* Parameter limits text */
+
+.param-limits {
+    font-size: 0.75rem !important;
+    /* Smaller font for limits */
+    margin-top: 0.3rem !important;
+}
+
+
+/* Modal header/footer refinements */
+
+.modal-header {
+    padding: 0.8rem !important;
+    /* Reduced from 1rem */
+    background-color: white;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.modal-footer {
+    padding: 0.8rem 1rem !important;
+    background-color: white;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+
+/* Responsive adjustments */
+
+@media (max-width: 992px) {
+    .modal-dialog {
+        width: 75vw !important;
+        max-width: 550px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .modal-dialog {
+        max-width: 95% !important;
+        margin: 1rem auto !important;
+    }
+    .parameters-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}

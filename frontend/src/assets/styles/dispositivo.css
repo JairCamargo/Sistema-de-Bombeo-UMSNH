@@ -1,0 +1,110 @@
+/* Card Styles */
+
+.card {
+    border-width: 2px;
+    background-color: #fff;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+
+/* Status Background Colors */
+
+.bg-success-subtle {
+    background-color: rgba(25, 135, 84, 0.05) !important;
+}
+
+.bg-warning-subtle {
+    background-color: rgba(255, 193, 7, 0.05) !important;
+}
+
+.bg-danger-subtle {
+    background-color: rgba(220, 53, 69, 0.05) !important;
+}
+
+
+/* Parameter Grid Layout */
+
+.parameter-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.parameter-item {
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.parameter-label {
+    font-size: 0.875rem;
+    color: #6c757d;
+    margin-bottom: 0.25rem;
+}
+
+.parameter-value {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+
+/* Status Colors */
+
+.status-normal .parameter-value {
+    color: #198754;
+}
+
+.status-warning .parameter-value {
+    color: #ffc107;
+}
+
+.status-danger .parameter-value {
+    color: #dc3545;
+}
+
+
+/* Badge Styles */
+
+.badge {
+    padding: 0.5em 1em;
+    font-weight: normal;
+}
+
+
+/* Custom Button Styles */
+
+.btn-custom {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    background-color: #0d6efd;
+    border: none;
+    box-shadow: 0 2px 4px rgba(13, 110, 253, 0.2);
+}
+
+.btn-custom:hover {
+    background-color: #0b5ed7;
+    cursor: pointer;
+}
+
+.btn-custom:active {
+    transform: translateY(0);
+    background-color: #0a58ca;
+    box-shadow: 0 2px 4px rgba(13, 110, 253, 0.2);
+}
+
+.btn-custom i {
+    font-size: 1.1rem;
+}
+
+.btn-custom:hover i {
+    transform: scale(1.15);
+}

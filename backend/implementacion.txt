@@ -1,0 +1,9 @@
+instale cors
+npm install bcrypt
+
+
+---> Tuve el error de que no sabia porque al inicio se mezclaban 
+los datos del dsDispisitvos.js y de la base de datos y un 
+error que ocacianaba era por los identificadores dado que el las bombas
+locales tenian un identiicador de 1-5 y de la base de datos igual por 
+ende opte por cambiar los identificadores locales de 50-55

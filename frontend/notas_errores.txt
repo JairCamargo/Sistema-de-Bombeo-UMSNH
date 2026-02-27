@@ -1,0 +1,30 @@
+El error del parpadeo tiene que ver con los estilos css.
+Comente todos los estilos css y la falla desaparecio.
+
+Sistema estable:
+->crear bomba
+->View_dispositivos
+import '@/assets/styles/dispositivoDialogo.css'
+
+Por el momento el sistema se mantiene estable pero 
+cuando descomento lo siguiente el sistema falla:
+import '@/assets/styles/dispositivo.css'
+import '@/assets/styles/menu.css' // Uncomment this line
+
+-----------------------------
+    SOLUCION DEL PARPADEO
+----------------------------
+Te explico la solución y el problema que teníamos:
+
+### Causa del Problema
+El parpadeo (`flickering`) ocurría debido a:
+1. Conflictos entre múltiples archivos CSS importados
+2. Transiciones (`transitions`) y animaciones conflictivas
+3. Transformaciones (`transforms`) que afectaban al modal
+4. Problemas de `z-index` y posicionamiento
+
+La solución fue efectiva porque:
+1. Se eliminaron los `transitions` que causaban conflicto
+2. Se mantuvieron los estilos visuales (`visual styles`)
+3. Se mejoró el `rendering performance`
+4. Se evitaron las transformaciones CSS problemáticas

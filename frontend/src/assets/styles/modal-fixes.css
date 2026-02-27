@@ -1,0 +1,38 @@
+/* Modal Performance Fixes */
+
+.modal,
+.modal-dialog,
+.modal-content,
+.modal-backdrop {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.modal.fade {
+    transition: none !important;
+}
+
+.modal.show {
+    display: block !important;
+    opacity: 1 !important;
+}
+
+
+/* Prevent modal movement */
+
+.modal-dialog {
+    position: relative !important;
+    margin: 1.75rem auto !important;
+    transform: none !important;
+}
+
+
+/* Ensure modal content stays in place */
+
+.modal-content {
+    position: relative !important;
+    transform: none !important;
+}

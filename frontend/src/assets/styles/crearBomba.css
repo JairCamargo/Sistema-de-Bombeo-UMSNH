@@ -1,0 +1,289 @@
+/* Variables para colores y temas */
+
+:root {
+    --primary-color: #4361ee;
+    --secondary-color: #3f37c9;
+    --success-color: #4cd964;
+    --warning-color: #ffd60a;
+    --danger-color: #ff3b30;
+    --light-bg: #f8f9fa;
+    --card-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+    --transition: all 0.3s ease;
+    --form-scale: 0.9;
+    --spacing-scale: 0.6;
+}
+
+
+/* Form Layout */
+
+.registro-form {
+    width: 100%;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 0.7rem;
+    padding: 1.2rem 1.5rem;
+    animation: fadeIn 0.5s ease;
+    font-size: 1.08rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+
+/* Información básica en fila */
+
+.basic-info {
+    display: flex;
+    flex-direction: row;
+    gap: 1.2rem;
+    margin-bottom: 1.2rem;
+    padding: 0.8rem;
+    background: linear-gradient(145deg, #ffffff, var(--light-bg));
+    border-radius: 10px;
+    box-shadow: var(--card-shadow);
+}
+
+.basic-info .form-group {
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 0;
+}
+
+
+/* Sección de Parámetros - Tarjetas anchas y poco separadas */
+
+.parametros-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-bottom: 0.2rem;
+    align-items: center;
+    /* Centra horizontalmente las tarjetas */
+}
+
+.param-group {
+    width: 100%;
+    max-width: 1400px;
+    min-width: 700px;
+    margin: 0.5rem auto;
+    /* Centra la tarjeta y agrega espacio arriba/abajo */
+    padding: 2.2rem 4rem 1.7rem 4rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 14px;
+    font-size: 1.22rem;
+    box-sizing: border-box;
+    background: #fff;
+    box-shadow: var(--card-shadow);
+    transition: var(--transition);
+}
+
+.param-group:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.10);
+}
+
+
+/* Inputs dentro de tarjetas */
+
+.param-group .form-control {
+    font-size: 1.22rem;
+    padding: 0.9rem 1.3rem;
+    min-height: 2.8rem;
+    height: 2.8rem;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+
+
+/* Inputs generales */
+
+.form-control {
+    padding: 0.5rem 0.9rem;
+    font-size: 1.07rem;
+    border: 2px solid #e9ecef;
+    border-radius: 7px;
+    transition: var(--transition);
+    background-color: #fff;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px rgba(67, 97, 238, 0.13);
+    outline: none;
+}
+
+
+/* Labels */
+
+.form-label {
+    font-size: 1.08rem;
+    font-weight: 600;
+    color: #2d3436;
+    margin-bottom: 0.18rem;
+    transition: var(--transition);
+}
+
+.form-label:hover {
+    color: var(--primary-color);
+}
+
+
+/* Botones */
+
+.btn {
+    padding: 0.55rem 1.3rem;
+    font-size: 1.08rem;
+    font-weight: 600;
+    border-radius: 7px;
+    min-width: 110px;
+    transition: var(--transition);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    border: none;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn.btn-secondary {
+    padding: 0.38rem 0.8rem;
+    font-size: 1.01rem;
+    margin-left: 0.2rem;
+}
+
+
+/* Footer */
+
+.form-footer {
+    background: linear-gradient(145deg, #ffffff, var(--light-bg));
+    border-radius: 10px;
+    padding: 0.7rem;
+    margin-top: 0.7rem;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Modal más delgado */
+
+.modal-dialog {
+    max-width: 900px !important;
+    width: 90vw !important;
+    margin: 1.2rem auto !important;
+    transition: max-width 0.2s;
+}
+
+@media (max-width: 1200px) {
+    .modal-dialog {
+        max-width: 98vw !important;
+        width: 98vw !important;
+    }
+}
+
+
+/* Responsive para móvil */
+
+@media (max-width: 1500px) {
+    .param-group {
+        max-width: 98vw;
+        min-width: 0;
+        padding: 1.2rem 1rem 1rem 1rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .registro-form {
+        max-width: 98vw;
+        padding: 0.7rem 0.3rem;
+    }
+    .parametros-section {
+        align-items: stretch;
+    }
+    .param-group {
+        max-width: 100%;
+        min-width: 0;
+        padding: 1.1rem 0.7rem 1rem 0.7rem;
+    }
+    .param-group .form-control {
+        font-size: 1.13rem;
+        padding: 0.65rem 1rem;
+        min-height: 2.3rem;
+        height: 2.3rem;
+    }
+    .basic-info {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .basic-info .form-group {
+        width: 100%;
+    }
+}
+
+
+/* Animaciones */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Toast Mejorado */
+
+.toast {
+    border-radius: 12px;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Iconos */
+
+.param-title i {
+    font-size: 1.08rem;
+    padding: 0.6rem;
+    border-radius: 12px;
+    background: var(--light-bg);
+    transition: var(--transition);
+    margin-bottom: 0.3rem;
+}
+
+.bi-pump {
+    color: var(--primary-color);
+}
+
+.bi-thermometer-half {
+    color: var(--danger-color);
+}
+
+.bi-lightning-charge-fill {
+    color: var(--warning-color);
+}
+
+.bi-activity {
+    color: var(--success-color);
+}
+
+.bi-water {
+    color: #0dcaf0;
+}
+
+.bi-geo-alt-fill,
+.bi-pin-map-fill {
+    color: #9b59b6;
+}

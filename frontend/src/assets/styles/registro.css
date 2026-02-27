@@ -1,0 +1,74 @@
+/* Base Modal Styles - Overriding Bootstrap defaults */
+
+.modal-dialog {
+    width: 350px !important;
+    /* Aumentado de 180px */
+    max-width: 350px !important;
+    /* Aumentado de 180px */
+    margin: 1.2rem auto !important;
+}
+
+
+/* Ensure content fits new width */
+
+.modal-content {
+    border-radius: 12px;
+    /* Aumentado de 8px */
+    border: none;
+    width: 100% !important;
+    margin: 0 auto;
+    padding: 0.4rem;
+    /* Aumentado de 0.2rem */
+    box-sizing: border-box;
+}
+
+
+/* Adjust header spacing */
+
+.modal-header {
+    border-bottom: none;
+    padding: 1rem 1.2rem 0.4rem;
+    /* Aumentado */
+}
+
+
+/* Adjust body content */
+
+.modal-body {
+    padding: 1rem;
+    /* Aumentado de 0.8rem */
+}
+
+
+/* Make form elements fit container */
+
+.form-control {
+    padding: 0.5rem 0.8rem;
+    /* Aumentado */
+    font-size: 0.9rem;
+    /* Aumentado */
+    width: 100% !important;
+}
+
+
+/* Responsive adjustments */
+
+@media (max-width: 576px) {
+    .modal-dialog {
+        width: 90% !important;
+        /* Ajustado para móviles */
+        max-width: 350px !important;
+        /* Mantener consistencia */
+        margin: 0.8rem auto !important;
+    }
+}
+
+
+/* Override Bootstrap defaults */
+
+.modal-dialog.modal-dialog-centered {
+    width: 350px !important;
+    /* Aumentado */
+    max-width: 350px !important;
+    /* Aumentado */
+}
